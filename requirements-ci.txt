@@ -24,4 +24,4 @@ av>=12,<20
 # rather than in the next unrelated push.
 coverage>=7.16.2,<8
 ruff>=0.16.9,<0.17
-pyyaml>=6.0.3,<7
+pyyaml>=6.0.4,<7
